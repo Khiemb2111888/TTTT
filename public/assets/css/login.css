@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #ff5722;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  display: flex;
+  width: 80%;
+  max-width: 1000px;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.left-section {
+  background: #ff5722;
+  color: white;
+  padding: 40px;
+  text-align: center;
+  flex: 1;
+}
+
+.left-section img {
+  width: 200px;
+  margin-bottom: 20px;
+  border-radius: 20%;
+}
+
+.left-section h2 {
+  font-size: 18px;
+}
+
+.right-section {
+  flex: 1;
+  padding: 40px;
+}
+
+.login-box {
+  text-align: center;
+}
+
+.login-box h2 {
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #e64a19;
+}
+
+/* Đặt kiểu chung cho các nút xã hội */
+.social-login {
+  display: flex;
+  justify-content: center; /* Căn giữa các nút */
+  gap: 15px; /* Khoảng cách giữa các nút */
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: 250px; /* Giới hạn chiều rộng của nút */
+  text-align: center;
+}
+
+/* Tạo hiệu ứng cho biểu tượng */
+.social-btn i {
+  font-size: 18px; /* Kích thước biểu tượng */
+}
+
+/* Kiểu cho nút Facebook */
+.facebook-btn {
+  background-color: #3b5998; /* Màu nền Facebook */
+  color: white;
+}
+
+.facebook-btn:hover {
+  background-color: #365899; /* Màu nền khi hover */
+}
+
+/* Kiểu cho nút Google */
+.google-btn {
+  background-color: #db4437; /* Màu nền Google */
+  color: white;
+}
+
+.google-btn:hover {
+  background-color: #c1351d; /* Màu nền khi hover */
+}
+
+/* Tùy chỉnh kiểu cho văn bản "HOẶC" */
+.extra-links span {
+  margin: 0 10px;
+  font-weight: bold;
+  color: #555;
+  font-size: 16px;
+}
